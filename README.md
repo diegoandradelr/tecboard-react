@@ -1,16 +1,68 @@
-# React + Vite
+# TecBoard React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido durante o curso **React 19: JSX, componentes, form action e useState** da Alura.
 
-Currently, two official plugins are available:
+## 📌 Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O TecBoard é uma aplicação React desenvolvida com foco nos conceitos fundamentais da biblioteca, utilizando:
 
-## React Compiler
+- JSX
+- Componentes reutilizáveis
+- Props
+- Estado com `useState`
+- `form action`
+- Organização de componentes
+- Estilização com CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tecnologias utilizadas
 
-## Expanding the ESLint configuration
+- React 19
+- JavaScript
+- Vite
+- CSS3
+- HTML5
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ▶️ Como executar o projeto
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/diegoandradelr/tecboard-react.git
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd tecboard-react
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Execute o projeto:
+
+```bash
+npm run dev
+```
+
+## 🌐 Deploy
+
+O projeto está publicado na Vercel:
+
+https://tecboard-react-nine.vercel.app/
+
+## 📚 Curso
+
+Curso realizado na plataforma Alura:
+
+- React 19: JSX, componentes, form action e useState
+
+## 👨‍💻 Autor
+
+Diego Andrade
+
+- GitHub: https://github.com/diegoandradelr
+- Linkedin: https://www.linkedin.com/in/diegoandradelr/
